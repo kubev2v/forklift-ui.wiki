@@ -1,6 +1,6 @@
 We can use this wiki to keep track of prominent development resources we will want to keep up to date and accessible.
 
-Vince's latest UI mockups (updated 9/15/2020): https://docs.google.com/presentation/d/1afr-e4gbapHzc4Rz4rWTowXzZW9GXpqUT9lDbEDcPto/edit#slide=id.p
+Vince's latest UI mockups (updated 9/25/2020): https://docs.google.com/presentation/d/1xUFNQPsQAmIrZdZNoG0G1D-UlOMc-OWFnKuwd_FR8Ao/edit?usp=sharing
 
 UI preview site: http://konveyor-virt-ui-preview.surge.sh/
 
