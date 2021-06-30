@@ -60,9 +60,9 @@ name
 namespace
 selfLink
 object
-provisioner
-metadata
-annotations
+  - provisioner
+  - metadata
+    - annotations
 ```
 
 # Networks (vsphere)
