@@ -1,1 +1,1 @@
-Welcome to the forklift-ui wiki! We use this to store incidental info to assist development that doesn't belong in the README. See the nav on the right side.
+Welcome to the forklift-ui wiki! We use this to store incidental info to assist development that doesn't belong in the README. See pages on the right-side nav.
