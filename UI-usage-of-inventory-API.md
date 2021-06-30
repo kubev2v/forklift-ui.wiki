@@ -1,6 +1,6 @@
 These are the MTV inventory properties being used by the UI. Objects and properties not listed here are not currently being used.
 
-Last updated: 2021-06-29 (forklift-ui main @ 8c357da)
+Last updated: 2021-06-29 (forklift-ui main @ `8c357da`)
 
 # Providers
 ```
