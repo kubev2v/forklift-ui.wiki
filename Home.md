@@ -1,5 +1,1 @@
-Welcome to the forklift-ui wiki!
-
-Mockups and other important links: https://github.com/konveyor/forklift-ui/wiki/Important-links
-
-Documented usage of inventory API: https://github.com/konveyor/forklift-ui/wiki/UI-usage-of-inventory-API
+Welcome to the forklift-ui wiki! We use this to store incidental info to assist development that doesn't belong in the README. See the nav on the right side.
