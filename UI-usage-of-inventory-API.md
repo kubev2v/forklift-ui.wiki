@@ -32,12 +32,13 @@ storageDomainCount (ovirt)
 ```
 
 # Hosts (vsphere)
-id
-name
-selfLink
-managementServerIp
-networkAdapters
-Datastores (vsphere)
+* `id`
+* `name`
+* `selfLink`
+* `managementServerIp`
+  * `networkAdapters`
+
+# Datastores (vsphere)
 id
 name
 selfLink
