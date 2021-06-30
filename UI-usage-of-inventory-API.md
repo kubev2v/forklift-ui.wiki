@@ -32,23 +32,30 @@ storageDomainCount (ovirt)
 ```
 
 # Hosts (vsphere)
-* `id`
-* `name`
-* `selfLink`
-* `managementServerIp`
-  * `networkAdapters`
+```
+id
+name
+selfLink
+managementServerIp
+networkAdapters
+```
 
 # Datastores (vsphere)
+```
 id
 name
 selfLink
+```
 
 # Storage Domains (ovirt)
+```
 id
 name
 selfLink
+```
 
 # Storage Classes (openshift)
+```
 name
 namespace
 selfLink
@@ -56,24 +63,32 @@ object
 provisioner
 metadata
 annotations
+```
 
 # Networks (vsphere)
+```
 id
 name
 selfLink
+```
 
 # Networks (ovirt)
+```
 id
 name
 selfLink
+```
 
 # Networks (openshift)
+```
 uid
 name
 namespace
 selfLink
+```
 
 # VMs (vsphere)
+```
 id
 name
 selfLink
@@ -81,13 +96,15 @@ revision
 revisionValidated
 concerns
 networks[]
-id
+ - id
 disks[]
-datastore
-id
+ - datastore
+   - id
 isTemplate
+```
 
 # VMs (ovirt)
+```
 id
 name
 selfLink
@@ -95,21 +112,25 @@ revision
 revisionValidated
 concerns
 nics[]
-profile
-network
+  - profile
+    - network
 diskAttachments[]
-disk
-storageDomain
+  - disk
+    - storageDomain
+```
 
 # Namespaces (openshift)
+```
 name
 selfLink
+```
 
 # Tree (each node)
+```
 kind
 object
-id
-name
-selfLink
+  - id
+  - name
+  - selfLink
 children
-
+```
