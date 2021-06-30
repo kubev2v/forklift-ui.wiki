@@ -23,9 +23,9 @@ spec
  - secret
    - name
    - namespace
-- clusterCount (vsphere and ovirt)
-- hostCount (vsphere and ovirt)
-- vmCount (all)
-- networkCount (all)
-- datastoreCount (vsphere)
-- storageDomainCount (ovirt)
+clusterCount (vsphere and ovirt)
+hostCount (vsphere and ovirt)
+vmCount (all)
+networkCount (all)
+datastoreCount (vsphere)
+storageDomainCount (ovirt)
