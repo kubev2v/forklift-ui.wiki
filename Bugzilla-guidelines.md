@@ -2,7 +2,7 @@ We use [Bugzilla](https://bugzilla.redhat.com/) to track QE-reported bugs and QE
 
 ## Best practices
 
-* If there is an issue in our repo that duplicates a BZ, a link to the BZ should be in the issue and a link to the issue should be in the BZ.
+* If there is an issue in our repo that duplicates a BZ, a link to the BZ should be in the issue and a link to the issue should be in the BZ. These are optional but can be helpful in managing assignment/labels/cross-linking during implementation.
 * If a PR needs to be backported to a release branch, it needs to have an associated BZ.
 * When opening a PR that will fix a BZ, put the prefix "Bug _____:" on it, where the blank is the BZ id number. This will cause a CI job to automatically cross-link the PR and the BZ. You can edit the PR title to add this if it already existed before the BZ, it should still work. If for some reason this doesn't work, manually put the link to the PR in the BZ and vice versa.
 * The CI job should automatically move the BZ to POST and MODIFIED states when a PR is opened/merged, but we should always verify this by hand. Sometimes there is weirdness with base branches and target releases that break this automation.
