@@ -38,4 +38,4 @@ You can use the "Change columns" button at the bottom to see more info.
 
 * [All MTV bugs](https://bugzilla.redhat.com/buglist.cgi?columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced)
 
-* Here's a quick link to [open a new bug on the Migration Toolkit for Virtualization product](https://bugzilla.redhat.com/enter_bug.cgi?product=Migration%20Toolkit%20for%20Virtualization).
+* Here's a quick link to [open a new bug on the Migration Toolkit for Virtualization product](https://bugzilla.redhat.com/enter_bug.cgi?product=Migration%20Toolkit%20for%20Virtualization). This is also at the bottom of the search results pages.
