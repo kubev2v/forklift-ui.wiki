@@ -1,4 +1,4 @@
-We use bugzilla to track QE-reported bugs and QE verification of changes backported during a release window. We need to be active in managing BZs while we have an active release branch, but otherwise we can mostly ignore it unless QE opens a bug we need to look at.
+We use [bugzilla](https://bugzilla.redhat.com/) to track QE-reported bugs and QE verification of changes backported during a release window. We need to be active in managing BZs while we have an active release branch, but otherwise we can mostly ignore it unless QE opens a bug we need to look at.
 
 ## Best practices
 
