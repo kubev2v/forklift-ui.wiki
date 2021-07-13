@@ -8,7 +8,7 @@ Here are some handy links to bookmarkable searches on Bugzilla:
 
 * Here's a quick link to [open a new bug on the Migration Toolkit for Virtualization product](https://bugzilla.redhat.com/enter_bug.cgi?product=Migration%20Toolkit%20for%20Virtualization).
 
-We use bugzilla to track QE-reported bugs and QE verification of changes backported during a release window.
+**We use bugzilla to track QE-reported bugs and QE verification of changes backported during a release window.**
 
 * If there is an issue in our repo that duplicates a BZ, a link to the BZ should be in the issue and a link to the issue should be in the BZ.
 
