@@ -1,14 +1,4 @@
-Here are some handy links to bookmarkable searches on Bugzilla:
-
-* [MTV bugs that are NEW, ASSIGNED or ON_DEV and have Component set to General, User Experience or Documentation](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=ON_DEV&columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&component=General&component=User%20Experience&component=Documentation&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced). Sorting this by target release is often useful.
-
-* [All MTV bugs with Component set to General, User Experience or Documentation](https://bugzilla.redhat.com/buglist.cgi?columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&component=General&component=User%20Experience&component=Documentation&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced)
-
-* [All MTV bugs](https://bugzilla.redhat.com/buglist.cgi?columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced)
-
-* Here's a quick link to [open a new bug on the Migration Toolkit for Virtualization product](https://bugzilla.redhat.com/enter_bug.cgi?product=Migration%20Toolkit%20for%20Virtualization).
-
-**We use bugzilla to track QE-reported bugs and QE verification of changes backported during a release window.**
+We use bugzilla to track QE-reported bugs and QE verification of changes backported during a release window.
 
 * If there is an issue in our repo that duplicates a BZ, a link to the BZ should be in the issue and a link to the issue should be in the BZ.
 
@@ -32,3 +22,13 @@ Here are some handy links to bookmarkable searches on Bugzilla:
   * Attachment (if there are relevant screenshots / yaml or something)
 
 * When discussing things in a BZ, if your comment includes any confidential info like server credentials, mark that comment as private with the checkbox above the field. If you are asking for information from someone else, use the needinfo fields at the bottom. The dropdowns there are finnicky, you can always just type comma-separated email addresses in "needinfo other users".
+
+Here are some handy links to bookmarkable searches on Bugzilla:
+
+* [MTV bugs that are NEW, ASSIGNED or ON_DEV and have Component set to General, User Experience or Documentation](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=ON_DEV&columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&component=General&component=User%20Experience&component=Documentation&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced). Sorting this by target release is often useful.
+
+* [All MTV bugs with Component set to General, User Experience or Documentation](https://bugzilla.redhat.com/buglist.cgi?columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&component=General&component=User%20Experience&component=Documentation&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced)
+
+* [All MTV bugs](https://bugzilla.redhat.com/buglist.cgi?columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced)
+
+* Here's a quick link to [open a new bug on the Migration Toolkit for Virtualization product](https://bugzilla.redhat.com/enter_bug.cgi?product=Migration%20Toolkit%20for%20Virtualization).
