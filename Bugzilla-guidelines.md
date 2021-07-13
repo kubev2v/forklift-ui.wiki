@@ -15,7 +15,7 @@ We use [Bugzilla](https://bugzilla.redhat.com/) to track QE-reported bugs and QE
   * Product (Migration Toolkit for Virtualization)
   * Component (usually User Experience or General, but if it's a backend bug you can put Controller or Operator)
   * Version (the version the bug is present in)
-  * Severity (optional but saves us from setting over it in the bug triage meeting if you are confident in the severity)
+  * Severity (optional but saves us from setting it in the bug triage meeting if you are confident in the severity)
     * Note the distinction between Severity and Priority. Don't set the Priority without approval from QE or Paige/Fabien. It is usually set during the bug triage meetings.
   * Target Release (the version we want to release the fix in, or pick some future version if we're not sure yet)
   * Status (NEW or ASSIGNED at first. POST = PR exists, MODIFIED = PR merged. other states are handled by QE)
