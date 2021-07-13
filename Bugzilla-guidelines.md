@@ -10,7 +10,9 @@ We use bugzilla to track QE-reported bugs and QE verification of changes backpor
 
 * The CI job should automatically move the BZ to POST and MODIFIED states when a PR is opened/merged, but we should always verify this by hand. Sometimes there is weirdness with base branches and target releases that break this automation.
 
-* When discussing things in a BZ, if your comment includes any confidential info like server credentials, mark that comment as private with the checkbox above the field. If you are asking for information from someone else, use the needinfo fields at the bottom. The dropdowns there are finnicky, you can always just type comma-separated email addresses in "needinfo other users".
+* When discussing things in a BZ, if your comment includes any confidential info like server credentials, mark that comment as private with the checkbox above the field.
+
+* If you are asking for information from someone else, use the needinfo fields at the bottom. The dropdowns there are finicky, you can always just type comma-separated email addresses in "needinfo other users".
 
 
 ## Fields that matter when opening a BZ
