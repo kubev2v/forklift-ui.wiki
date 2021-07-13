@@ -13,8 +13,6 @@ We use bugzilla to track QE-reported bugs and QE verification of changes backpor
 
 ## Fields that matter when opening a BZ
 
-The rest can be left blank.
-
   * Product (Migration Toolkit for Virtualization)
   * Component (usually User Experience or General, but if it's a backend bug you can put Controller or Operator)
   * Version (the version the bug is present in)
@@ -28,6 +26,8 @@ The rest can be left blank.
   * Summary (something hinting at expected behavior / how to verify the fix, usually)
   * Description (don't have to include all the template shit as long as it's clear how to reproduce the bug / verify the fix)
   * Attachment (if there are relevant screenshots / yaml or something)
+
+The rest can be left blank.
 
 ## Handy search bookmarks
 You can use the "Change columns" button at the bottom to see more info.
