@@ -24,7 +24,7 @@ We use [Bugzilla](https://bugzilla.redhat.com/) to track QE-reported bugs and QE
   * needinfo (if you know you need a reply from someone, put their email here. can also add this on comments later)
   * Internal Whiteboard (set it to "v2v")
   * Summary (something hinting at expected behavior / how to verify the fix, usually)
-  * Description (don't have to include all the template shit as long as it's clear how to reproduce the bug / verify the fix)
+  * Description (don't have to include all the template stuff as long as it's clear how to reproduce the bug / verify the fix)
   * Attachment (if there are relevant screenshots / yaml or something)
 
 The rest can be left blank.
