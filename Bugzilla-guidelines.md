@@ -18,6 +18,7 @@ We use [Bugzilla](https://bugzilla.redhat.com/) to track QE-reported bugs and QE
   * Severity (optional but saves us from setting it in the bug triage meeting if you are confident in the severity)
     * Note the distinction between Severity and Priority. Don't set the Priority without approval from QE or Paige/Fabien. It is usually set during the bug triage meetings.
   * Target Release (the version we want to release the fix in, or pick some future version if we're not sure yet)
+    * For bugs opened by QE, this shouldn't be changed without approval. This is often adjusted during the bug triage call.
   * Status (NEW or ASSIGNED at first. POST = PR exists, MODIFIED = PR merged. other states are handled by QE)
   * Assignee (if you will be working on it put your email address, otherwise it will default to Fabien)
   * needinfo (if you know you need a reply from someone, put their email here. can also add this on comments later)
