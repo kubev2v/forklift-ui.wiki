@@ -23,7 +23,8 @@ We use bugzilla to track QE-reported bugs and QE verification of changes backpor
 
 * When discussing things in a BZ, if your comment includes any confidential info like server credentials, mark that comment as private with the checkbox above the field. If you are asking for information from someone else, use the needinfo fields at the bottom. The dropdowns there are finnicky, you can always just type comma-separated email addresses in "needinfo other users".
 
-Here are some handy links to bookmarkable searches on Bugzilla. You can use the "Change columns" button at the bottom to see more info.
+## Handy search bookmarks
+You can use the "Change columns" button at the bottom to see more info.
 
 * [MTV bugs that are NEW, ASSIGNED, ON_DEV or FAILED_QA and have Component set to General, User Experience or Documentation](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&bug_status=ASSIGNED&bug_status=ON_DEV&bug_status=FAILED_QA&columnlist=product%2Ccomponent%2Cassigned_to%2Cbug_status%2Cresolution%2Cshort_desc%2Cchangeddate%2Ctarget_release%2Ccf_internal_whiteboard&component=General&component=User%20Experience&component=Documentation&product=Migration%20Toolkit%20for%20Virtualization&query_format=advanced). Sorting this by target release is often useful.
 
