@@ -2,7 +2,7 @@ These are the MTV inventory properties being used by the UI. Objects and propert
 
 Last updated: 2021-06-29 (forklift-ui main @ `8c357da`)
 
-# Providers
+# Providers detail=1
 ```
 uid
 name
@@ -31,7 +31,7 @@ datastoreCount (vsphere)
 storageDomainCount (ovirt)
 ```
 
-# Hosts (vsphere)
+# Hosts (vsphere) detail=1
 ```
 id
 name
@@ -40,21 +40,21 @@ managementServerIp
 networkAdapters
 ```
 
-# Datastores (vsphere)
+# Datastores (vsphere) detail=0
 ```
 id
 name
 selfLink
 ```
 
-# Storage Domains (ovirt)
+# Storage Domains (ovirt) detail=0
 ```
 id
 name
 selfLink
 ```
 
-# Storage Classes (openshift)
+# Storage Classes (openshift) detail=1
 ```
 name
 namespace
@@ -65,21 +65,21 @@ object
     - annotations
 ```
 
-# Networks (vsphere)
+# Networks (vsphere) detail=0
 ```
 id
 name
 selfLink
 ```
 
-# Networks (ovirt)
+# Networks (ovirt) detail=0
 ```
 id
 name
 selfLink
 ```
 
-# Networks (openshift)
+# Networks (openshift) detail=0
 ```
 uid
 name
@@ -87,7 +87,7 @@ namespace
 selfLink
 ```
 
-# VMs (vsphere)
+# VMs (vsphere) detail=1
 ```
 id
 name
@@ -103,7 +103,7 @@ disks[]
 isTemplate
 ```
 
-# VMs (ovirt)
+# VMs (ovirt) detail=1
 ```
 id
 name
@@ -119,13 +119,13 @@ diskAttachments[]
     - storageDomain
 ```
 
-# Namespaces (openshift)
+# Namespaces (openshift) detail=0
 ```
 name
 selfLink
 ```
 
-# Tree (each node)
+# Tree (each node) detail=0
 ```
 kind
 object
